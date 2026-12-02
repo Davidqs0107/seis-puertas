@@ -19,6 +19,102 @@ export_credentials.cfg
 data_*/
 mono_crash.*.json
 
+# ------------------------------------------------------------
+# Builds exportados (no se versionan)
+# ------------------------------------------------------------
+# Los exports se generan con "Exportar proyecto" y no se suben.
+# Si en el futuro se compila desde CI, cambia esto por una release.
+/build/
+/builds/
+/dist/
+*.exe
+*.pck
+*.zip
+*.apk
+*.aab
+*.x86_64
+*.arm64
+*.wasm
+
+# ------------------------------------------------------------
+# Sistema operativo y editores
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.vscode/
+.idea/
+*.swp
+*~
+
+# ------------------------------------------------------------
+# Sistema de archivos
+# ------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.log
+
+# ------------------------------------------------------------
+# NO ignorar (importante en Godot 4.4+)
+# ------------------------------------------------------------
+# Los archivos .import LATERALES (al lado del asset) contienen los
+# ajustes de importacion (filtro de textura, mipmaps, repeat).
+# Si no se versionan, cada persona ve el arte con distinta nitidez.
+# -> NO anadir "*.import" aqui. La plantilla de Godot 4.7 ya es correcta.
+#
+# Los originales (.aseprite, .psd, .blend) SI se versionan: van en
+# assets/source/, que lleva un .gdignore para que Godot no los importe.
+
+# ==========================================================
+# Tiny Valor: Las Seis Puertas — reglas adicionales
+# ==========================================================
+
+# Builds exportados (nunca se versionan binarios)
+*.exe
+*.pck
+*.zip
+*.apk
+*.aab
+*.x86_64
+*.arm64
+*.wasm
+/build/
+/builds/
+/dist/
+/export/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema de archivos
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.log
+
+# ==========================================================
+# NO AÑADIR: *.import
+# En Godot 4.4+ el archivo .import lateral guarda los ajustes
+# de importación (filtro de textura, mipmaps, repeat). Si se
+# ignora, cada persona ve el arte con distinta nitidez.
+# Los .import SÍ se versionan.
+# ==========================================================
+
 # Export outputs
 *.exe
 # Uncomment if your project does not version PCK files as runtime dependencies.
