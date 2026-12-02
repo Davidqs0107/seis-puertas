@@ -13,20 +13,19 @@ de una cura.**
 
 ## Requisitos
 
-| Herramienta | Versión | Estado en esta máquina |
-|---|---|---|
-| **Godot** | **4.7** (estándar, no .NET) | ⚠️ **No instalado** — hay que instalarlo |
-| Git | cualquiera | ✅ Repo inicializado |
+| Herramienta | Versión                     | Estado en esta máquina |
+| ----------- | --------------------------- | ---------------------- |
+| **Godot**   | **4.7.2 stable** (portable) | ✅                     |
+| Git         | cualquiera                  | ✅ Repo inicializado   |
 
-> Descarga: [godotengine.org/download](https://godotengine.org/download) → **4.7 →
-> "Godot Engine" → Windows x86_64 → ZIP**. La versión *standard* es la que quieres
-> (sin C#).
+> El Godot es **portable** (no instalado): es una carpeta con el `.exe` dentro, en
+> ``. La variante `\_console.exe` de al lado muestra los
+> errores de GDScript por stdout — útil cuando el panel Output del editor no basta.
 
 ## Abrir el proyecto
 
 ```bash
 # Opción A: desde el editor
-godot --editor --path H:/personal/juegostreejs/seis-puertas
 
 # Opción B: abrir Godot y elegir "Importar" -> seleccionar project.godot
 ```
@@ -37,7 +36,7 @@ unos segundos. Es normal.
 ## Ejecutar
 
 ```bash
-godot --path H:/personal/juegostreejs/seis-puertas
+
 ```
 
 ---
@@ -66,18 +65,18 @@ Detalle completo de cada carpeta: `documentos/06-GUIA-DE-IMPLEMENTACION.md`.
 
 ## Documentos de diseño
 
-| # | Documento | Qué resuelve |
-|---|---|---|
-| 00 | [`00-INDICE.md`](documentos/00-INDICE.md) | Mapa del set, convenciones, preguntas abiertas |
-| 01 | [`01-GDD.md`](documentos/01-GDD.md) | Visión, pilares, bucle, alcance, no-objetivos, riesgos |
-| 02 | [`02-HISTORIA-Y-MUNDO.md`](documentos/02-HISTORIA-Y-MUNDO.md) | Aurelia, el Cisma, los 6 guardianes, los 3 finales |
-| 03 | [`03-sistemas-y-balance.md`](documentos/03-sistemas-y-balance.md) | **Todos los números canónicos** |
-| 04 | `04-REGION-Y-JEFES.md` | *(pendiente)* Regiones y patrones de los 6 jefes |
-| 05 | `05-GAME-FEEL-Y-JUICE.md` | *(pendiente)* Hitstop, cámara, feedback, accesibilidad |
-| 06 | [`06-GUIA-DE-IMPLEMENTACION.md`](documentos/06-GUIA-DE-IMPLEMENTACION.md) | Arquitectura, nodos, autoloads, trampas del motor |
-| 07 | `07-ROADMAP.md` | *(pendiente)* Hitos con criterios de aceptación |
-| 08 | `08-CHECKLISTS-Y-QA.md` | *(pendiente)* Verificación por sistema |
-| 09 | [`09-BACKLOG-CREATIVO.md`](documentos/09-BACKLOG-CREATIVO.md) | Lo que no entra en el MVP + inventario de assets |
+| #   | Documento                                                                 | Qué resuelve                                                               |
+| --- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| 00  | [`00-INDICE.md`](documentos/00-INDICE.md)                                 | Mapa del set, convenciones, preguntas abiertas                             |
+| 01  | [`01-GDD.md`](documentos/01-GDD.md)                                       | Visión, pilares, bucle, alcance, no-objetivos, riesgos                     |
+| 02  | [`02-HISTORIA-Y-MUNDO.md`](documentos/02-HISTORIA-Y-MUNDO.md)             | Aurelia, el Cisma, los 6 guardianes, los 3 finales                         |
+| 03  | [`03-SISTEMAS-Y-BALANCE.md`](documentos/03-SISTEMAS-Y-BALANCE.md)         | **Todos los números canónicos**                                            |
+| 04  | [`04-REGION-Y-JEFES.md`](documentos/04-REGION-Y-JEFES.md)                 | Las 6 regiones, los peligros y las hojas de patrón de los 6 guardianes     |
+| 05  | [`05-GAME-FEEL-Y-JUICE.md`](documentos/05-GAME-FEEL-Y-JUICE.md)           | Hitstop, cámara, feedback, accesibilidad, anti-patterns                    |
+| 06  | [`06-GUIA-DE-IMPLEMENTACION.md`](documentos/06-GUIA-DE-IMPLEMENTACION.md) | **Arquitectura**, node trees, autoloads, colisión, input, trampas de Godot |
+| 07  | [`07-ROADMAP.md`](documentos/07-ROADMAP.md)                               | Hitos 0–11 con entregables, criterios de aceptación y plan B               |
+| 08  | [`08-CHECKLISTS-Y-QA.md`](documentos/08-CHECKLISTS-Y-QA.md)               | 17 checklists + las 12 trampas de Godot como casos de prueba               |
+| 09  | [`09-BACKLOG-CREATIVO.md`](documentos/09-BACKLOG-CREATIVO.md)             | Ideas que no entran en el MVP y **cuándo** entran                          |
 
 ---
 
@@ -106,12 +105,12 @@ un guardián o sacrificando un punto de atributo permanente en un Altar de Sangr
 
 Cuatro salidas cuando estás en apuros, cada una se paga con algo distinto:
 
-| Salida | Se paga con |
-|---|---|
-| Poción | HP y recursos (escasez) |
-| Foco de Ceniza | La ceniza acumulada (deja de ser potencia) |
-| Altar de Sangre | Un punto de atributo **permanente** |
-| Huir | El progreso de la región |
+| Salida          | Se paga con                                |
+| --------------- | ------------------------------------------ |
+| Poción          | HP y recursos (escasez)                    |
+| Foco de Ceniza  | La ceniza acumulada (deja de ser potencia) |
+| Altar de Sangre | Un punto de atributo **permanente**        |
+| Huir            | El progreso de la región                   |
 
 **Ninguna es gratis.** Ese es el juego.
 
@@ -130,4 +129,4 @@ de importación: nitidez, mipmaps). El `.gitignore` de la plantilla lo hace bien
 
 ---
 
-*Documento siguiente: `documentos/00-INDICE.md`*
+_Documento siguiente: `documentos/00-INDICE.md`_

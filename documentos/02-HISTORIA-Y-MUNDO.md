@@ -74,7 +74,7 @@ Entonces, el noveno año, **alguien abrió el sello desde dentro**.
 > mismas vetas. Rompió el sello **por abajo**.
 
 El sello cedió. Los seis Guardianes, que ya cargaban la corrupción, recibieron el
-*exceso* de golpe: la Hecatombe que estaba abajo之上的肯塞 arriba a través de ellos. El
+*exceso* de golpe: la Hecatombe que estaba abajo **subió** a través de ellos. El
 Cisma del Sello no fue una batalla. Fue un **accidente que ningún plan cubría**.
 
 ### 2.3 La Orden del Alba
@@ -342,4 +342,4 @@ es que es **un verdugo que sigue el protocolo**. El juego no necesita gore; nece
 
 ---
 
-*Ver también: `01-GDD.md`, `04-region-y-jefes.md`*
+*Ver también: `01-GDD.md`, `04-REGION-Y-JEFES.md`*

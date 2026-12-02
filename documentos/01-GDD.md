@@ -1,7 +1,7 @@
 # Game Design Document — Tiny Valor: Sixfold Oath
 
 > Versión: 2.0 (pulido) · Estado: **borrador vivo** · Motor: Godot 4.3+
-> Documento canónico de visión. Los números viven en `03-sistemas-y-balance.md`.
+> Documento canónico de visión. Los números viven en `03-SISTEMAS-Y-BALANCE.md`.
 
 ---
 
@@ -156,7 +156,7 @@ campamento con 0 y la alarma al 40%. Esa es una buena partida.
 
 ## 7. Mecánicas centrales
 
-*(Detalle completo y números en `03-sistemas-y-balance.md`. Resumen aquí.)*
+*(Detalle completo y números en `03-SISTEMAS-Y-BALANCE.md`. Resumen aquí.)*
 
 ### 7.1 Atributos (5)
 `1` Fuerza · `2` Agilidad · `3` Destreza · `4` Vitalidad · `5` Reflejos
@@ -181,7 +181,7 @@ Escala por reanimación de campamento. Visible siempre en el HUD. Cuando sube:
 - El Altar de Sangre **consume un punto de atributo ya invertido** (permanente en la run).
 
 ### 7.5 La Linterna de Ceniza (mecánica de carga)
-Ver `03-sistemas-y-balance.md` §4. La versión corta: la Linterna es tu **presupuesto de
+Ver `03-SISTEMAS-Y-BALANCE.md` §4. La versión corta: la Linterna es tu **presupuesto de
 riesgo**. La llenas con esencia (subir de nivel) o la gastas en **Foco de Ceniza**: un
 destello que limpia proyectiles enemigos y empuja. La decisión "nivel ahora vs. una
 pocion de emergencia" es el corazón del combate.
@@ -205,7 +205,7 @@ Cada acción tiene equivalente de mando. El HUD no muestra keycaps si hay mando 
 
 ---
 
-## 9. Arquitectura de contenido (resumen; detalle en `04-region-y-jefes.md`)
+## 9. Arquitectura de contenido (resumen; detalle en `04-REGION-Y-JEFES.md`)
 
 | # | Región | Guardián | Idea de combate que introduce |
 |---|--------|-----------|-------------------------------|
@@ -256,7 +256,7 @@ Cada acción tiene equivalente de mando. El HUD no muestra keycaps si hay mando 
 
 ## 11. Dirección de arte y tono
 
-*(Detalle en `05-game-feel-y-juice.md` y `02-HISTORIA-Y-MUNDO.md`.)*
+*(Detalle en `05-GAME-FEEL-Y-JUICE.md` y `02-HISTORIA-Y-MUNDO.md`.)*
 
 - **Top-down 3/4**, sprites pequeños (Tiny RPG pack como base), sombras marcadas.
 - **Oscuridad por defecto**: `CanvasModulate` oscurece la escena y la Linterna de Ceniza
@@ -314,4 +314,4 @@ Si la tasa de Altar de Sangre baja del 15%, la escasez de curas está **demasiad
 
 ---
 
-*Ver también: `02-HISTORIA-Y-MUNDO.md`, `03-sistemas-y-balance.md`*
+*Ver también: `02-HISTORIA-Y-MUNDO.md`, `03-SISTEMAS-Y-BALANCE.md`*

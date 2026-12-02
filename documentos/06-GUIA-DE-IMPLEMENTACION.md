@@ -393,7 +393,7 @@ Ningún sistema debe poder "golpear" al jugador a través de su `CharacterBody2D
 
 ### 7.1 `BalanceDB` — el único lugar con números
 
-- Todos los valores de `03-sistemas-y-balance.md` se transcriben **una vez** aquí.
+- Todos los valores de `03-SISTEMAS-Y-BALANCE.md` se transcriben **una vez** aquí.
 - Si un número está **hardcodeado en un `.gd`**, es un bug: se saca de `BalanceDB`.
 - El doc de balance y el `.tres` deben coincidir. Cuando cambies uno, cambias el otro
   en el mismo commit.
@@ -638,7 +638,7 @@ top-down).
 ### 10.5 Regla de atribución
 Los packs son **gratuitos pero con licencia**. Antes de publicar, dejar el aviso de
 licencia de cada pack en `assets/packs/CREDITOS.md` (o en la pantalla de créditos del
-juego). Esto es义务 legal, no opcional.
+juego). Esto es obligación legal, no opcional.
 
 ---
 
@@ -663,4 +663,4 @@ juego). Esto es义务 legal, no opcional.
 
 ---
 
-*Ver también: `01-GDD.md`, `03-sistemas-y-balance.md`, `07-ROADMAP.md`*
+*Ver también: `01-GDD.md`, `03-SISTEMAS-Y-BALANCE.md`, `07-ROADMAP.md`*

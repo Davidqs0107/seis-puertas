@@ -94,7 +94,7 @@ decisión. **El 15% está calibrado para que la escalada duela en el HP, no en e
 |---|---|
 | Uso | 1 tecla (Q / X) |
 | Curación | 35% de HP máximo **modificado por Vitalidad** (×1.10 por punto de Vitalidad) |
-| Tiempo de uso | 0.6 s (el jugador queda lento, no、根 bloqueado) |
+| Tiempo de uso | 0.6 s (el jugador queda lento, no queda bloqueado) |
 | Cancelable | Sí, con dash (coste: no cura) |
 | Capacidad máxima | 3 pociones |
 | Inicio de región | 2 pociones (Difícil: 1) |
@@ -180,7 +180,7 @@ Sin techo, "todo en Fuerza" (27 puntos) = ×3.16 daño, trivial. Con techo bland
 puntos, el jugador tiene que **repartir**. Esto:
 - Hace que las **mutaciones** (que no escalan con atributos) sean el vrai motor de build.
 - Hace que la **destreza** (crítico) tenga un techo real: el crítico se vuelve "probable
-  pero no seguro", lo que evita el "c数为1" de los roguelites.
+  pero no seguro", lo que evita el "crítico de 1 en 1" de los roguelites.
 - Mantiene al **Reflejos** como stat de supervivencia sin que el dash sea gratis.
 
 ### 5.2 Curva de "puntos útiles"
@@ -286,7 +286,7 @@ que **nunca se ofrezcan 3 de la misma categoría**.
 ### 7.2 Reglas de la offering (3 de 3)
 1. Nunca 3 de la misma categoría (Área / Crítico / Movilidad / Defensa / Daño / Riesgo / Utilidad).
 2. Nunca ofrecer una mutación que el jugador ya tiene (a menos que se añada una **versión
-   mejorada** desbloqueable con Ceniza → ver `09-backlog-creativo.md`).
+   mejorada** desbloqueable con Ceniza → ver `09-BACKLOG-CREATIVO.md`).
 3. El orden de la offering se sorts por **categoría**, no por power, para que el jugador
    **elija**, no recibe.
 

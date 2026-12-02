@@ -40,8 +40,8 @@
 |---|---|---|
 | **Altar de Sangre móvil** (cambia de posición cada región) | Post-MVP | Refuerza que la "curación cara" está *en un sitio concreto* que hay que recordar |
 | **Frasco de Ceniza escondido** (drop raro que da 1 poción) | Cuando la economía de curas se sienta estable | Ya está en `03` §3.1; aquí se decide **dónde** se esconde: en los camps más lejanos |
-| **Cofre de la región** con una **reliquia** (1 de 6,永久 en la run) | Cuando existan los 6 guardianes | La reliquia es el "segundo objeto" que hace la build más personal que los atributos |
-| **Altar de Ceniza** que resetea la alarma a cambio de algo | Solo si la alarma se siente injusta | ⚠️ **Peligroso**: rompe el Pilar 1 si es demasiadoAccessible |
+| **Cofre de la región** con una **reliquia** (1 de 6, permanente en la run) | Cuando existan los 6 guardianes | La reliquia es el "segundo objeto" que hace la build más personal que los atributos |
+| **Altar de Ceniza** que resetea la alarma a cambio de algo | Solo si la alarma se siente injusta | ⚠️ **Peligroso**: rompe el Pilar 1 si es demasiado accesible |
 | **Runa oculta** (4 por región) que da una pista de la historia | Cuando haya texto final completo | Recompensa la exploración sin mapa grande |
 
 ---
@@ -140,5 +140,5 @@
 
 ---
 
-*Ver también: `01-GDD.md` (no-objetivos y riesgos), `03-sistemas-y-balance.md`,
+*Ver también: `01-GDD.md` (no-objetivos y riesgos), `03-SISTEMAS-Y-BALANCE.md`,
 `07-ROADMAP.md`*

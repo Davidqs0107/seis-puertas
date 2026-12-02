@@ -2,8 +2,6 @@
 
 > Proyecto: **Tiny Valor: Sixfold Oath** / **Las Seis Puertas**
 > Motor objetivo: **Godot 4.3+** (GDScript), export a Windows / Linux / Steam Deck / Web
-> Carpeta del proyecto Godot: `H:/personal/juegostreejs/seis-puertas/`
-> Carpeta de este centro de docs: `H:/personal/juegostreejs/seis-puertas/documentos/`
 
 Este centro de documentación es la **fuente de verdad de diseño** del juego. Todo el
 código (Godot) y todo el arte deben derivarse de lo que está aquí. Si el código y el
@@ -14,13 +12,13 @@ tome una decisión nueva, y entonces se actualiza este doc **primero**).
 
 ## Reglas de uso
 
-1. **No se escribe código aquí.** Los documentostalk about *qué* es el juego y *por qué*.
+1. **No se escribe código aquí.** Los documentostalk about _qué_ es el juego y _por qué_.
    Los valores numéricos sí se documentan (son decisiones de diseño), pero no hay
    GDScript, ni shaders, ni snippets.
 2. **Cada decisión tiene motivo.** Si algo cambia, se anota el porqué en el changelog
    del final del documento afectado.
 3. **Los documentos son la verdad, el balance vive en un solo sitio.**
-   Los números canónicos están en `03-sistemas-y-balance.md`. Si un número aparece en
+   Los números canónicos están en `03-SISTEMAS-Y-BALANCE.md`. Si un número aparece en
    dos sitios, manda ese.
 4. **Los documentos son para pensar, no para contemplarse.** Si un documento no cambia
    una decisión concreta, sobra.
@@ -29,18 +27,18 @@ tome una decisión nueva, y entonces se actualiza este doc **primero**).
 
 ## Mapa de documentos
 
-| # | Documento | Qué resuelve |
-|---|-----------|--------------|
-| 00 | `00-INDICE.md` | Este mapa, convenciones y changelog global. |
-| 01 | `01-GDD.md` | Game Design Document pulido: visión, pilares, loop, alcance, no-objetivos. |
-| 02 | `02-HISTORIA-Y-MUNDO.md` | Narrativa: el Cisma del Sello, los Seis Guardianes como personajes, ambientación, tono. |
-| 03 | `03-sistemas-y-balance.md` | Mecánicas profundas: alarma, curas, atributos, mutaciones, spawn, difficulty. Tabla canónica de números. |
-| 04 | `04-region-y-jefes.md` | Diseño de las 6 regiones y los patrones de los 6 jefes. |
-| 05 | `05-game-feel-y-juice.md` | Dirección de "juice": hitstop, shake, flash, knockback, cámara, feedback. |
-| 06 | `06-guia-de-implementacion.md` | Cómo traducir el diseño a Godot 4: escenas, nodos, datos, flujo de escenas, pitfalls. |
-| 07 | `07-roadmap.md` | Hitos, orden de trabajo, criterios de aceptación, qué NO entra en el MVP. |
-| 08 | `08-checklists-y-qa.md` | Listas de verificación para probar el juego sin bugs ni "game feel" roto. |
-| 09 | `09-backlog-creativo.md` | Ideas que no entran en el MVP pero que ya están pensadas: armas, enemigos extra, eventos, variantes. |
+| #   | Documento                      | Qué resuelve                                                                                             |
+| --- | ------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| 00  | `00-INDICE.md`                 | Este mapa, convenciones y changelog global.                                                              |
+| 01  | `01-GDD.md`                    | Game Design Document pulido: visión, pilares, loop, alcance, no-objetivos.                               |
+| 02  | `02-HISTORIA-Y-MUNDO.md`       | Narrativa: el Cisma del Sello, los Seis Guardianes como personajes, ambientación, tono.                  |
+| 03  | `03-SISTEMAS-Y-BALANCE.md`     | Mecánicas profundas: alarma, curas, atributos, mutaciones, spawn, difficulty. Tabla canónica de números. |
+| 04  | `04-REGION-Y-JEFES.md`         | Diseño de las 6 regiones y los patrones de los 6 jefes.                                                  |
+| 05  | `05-GAME-FEEL-Y-JUICE.md`      | Dirección de "juice": hitstop, shake, flash, knockback, cámara, feedback.                                |
+| 06  | `06-GUIA-DE-IMPLEMENTACION.md` | Cómo traducir el diseño a Godot 4: escenas, nodos, datos, flujo de escenas, pitfalls.                    |
+| 07  | `07-ROADMAP.md`                | Hitos, orden de trabajo, criterios de aceptación, qué NO entra en el MVP.                                |
+| 08  | `08-CHECKLISTS-Y-QA.md`        | Listas de verificación para probar el juego sin bugs ni "game feel" roto.                                |
+| 09  | `09-BACKLOG-CREATIVO.md`       | Ideas que no entran en el MVP pero que ya están pensadas: armas, enemigos extra, eventos, variantes.     |
 
 ---
 
@@ -49,28 +47,28 @@ tome una decisión nueva, y entonces se actualiza este doc **primero**).
 - **Nombre en pantalla**: "Tiny Valor: Sixfold Oath" (internacional) / "Las Seis Puertas" (español).
 - **Nombre de proyecto en disco**: `seis-puertas` (kebab-case, ya establecido).
 - **Tensión de diseño se llama "Riesgo"**: hay tres monedas distintas y no deben mezclarse
-  en la mente del jugador → ver `03-sistemas-y-balance.md` §1.
+  en la mente del jugador → ver `03-SISTEMAS-Y-BALANCE.md` §1.
 - **Región**: las 6 zonas jugables. **Puerta**: el umbral físico a la región. **Guardián**: el jefe.
 - Números en tablas. always.
 
 ### Glosario
 
-| Término | Significado |
-|---|---|
-| **Alma** | Moneda de **cuota**. Cada muerte da almas. Al alcanzar la cuota se forja la Llave Rúnica. |
-| **Esencia** | Moneda de **nivel**. Absorberla sube de nivel → da 3 puntos de atributo. Nunca escasea. |
-| **Ceniza** | Moneda de **metajuego**. Persiste entre partidas (se gasta en la Memoria del hub). |
-| **Alarma** | Contador 0–10+ de tensión de la región. Sube **una vez por campamento reanimado**. |
-| **Campamento** | Grupo de 5–12 enemigos. Es la unidad de spawn y de riesgo. |
-| **Hito de Ceniza** | Lo que deja un campamento limpio. **Pisarlo re anima el campamento** (+1 alarma). |
-| **Llave Rúnica** | Se forja al cumplir la cuota de almas. Abre la puerta del guardián. **No se pierde al morir.** |
+| Término                | Significado                                                                                                              |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| **Alma**               | Moneda de **cuota**. Cada muerte da almas. Al alcanzar la cuota se forja la Llave Rúnica.                                |
+| **Esencia**            | Moneda de **nivel**. Absorberla sube de nivel → da 3 puntos de atributo. Nunca escasea.                                  |
+| **Ceniza**             | Moneda de **metajuego**. Persiste entre partidas (se gasta en la Memoria del hub).                                       |
+| **Alarma**             | Contador 0–10+ de tensión de la región. Sube **una vez por campamento reanimado**.                                       |
+| **Campamento**         | Grupo de 5–12 enemigos. Es la unidad de spawn y de riesgo.                                                               |
+| **Hito de Ceniza**     | Lo que deja un campamento limpio. **Pisarlo re anima el campamento** (+1 alarma).                                        |
+| **Llave Rúnica**       | Se forja al cumplir la cuota de almas. Abre la puerta del guardián. **No se pierde al morir.**                           |
 | **Linterna de Ceniza** | El farol del jugador. Se llena con la ceniza de los enemigos muertos y se gasta en el **Foco de Ceniza** (defensa pura). |
-| **Foco de Ceniza** | Burst defensivo: empuja enemigos, destruye proyectiles, da 0.5 s de invulnerabilidad. **No hace daño.** |
-| **Altar de Sangre** | Convierte **1 punto de atributo** en 1 poción. Cada sacrificio **+8% HP al guardián**. |
-| **Mutación** | Elección de build cada 6 niveles. Cambia **la silueta** del combo, no solo sus números. |
-| **Reliquia** | Recompensa permanente *dentro de la partida* que da un guardián. |
-| **Oath / Juramento** | Una partida completa: las 6 puertas, en el orden que elija el jugador. |
-| **Ecos** | Meta-moneda entre partidas. Distinta de la Ceniza (que es intra-partida). |
+| **Foco de Ceniza**     | Burst defensivo: empuja enemigos, destruye proyectiles, da 0.5 s de invulnerabilidad. **No hace daño.**                  |
+| **Altar de Sangre**    | Convierte **1 punto de atributo** en 1 poción. Cada sacrificio **+8% HP al guardián**.                                   |
+| **Mutación**           | Elección de build cada 6 niveles. Cambia **la silueta** del combo, no solo sus números.                                  |
+| **Reliquia**           | Recompensa permanente _dentro de la partida_ que da un guardián.                                                         |
+| **Oath / Juramento**   | Una partida completa: las 6 puertas, en el orden que elija el jugador.                                                   |
+| **Ecos**               | Meta-moneda entre partidas. Distinta de la Ceniza (que es intra-partida).                                                |
 
 ---
 
@@ -82,12 +80,12 @@ Formato: `AAAA-MM-DD — Decisión — Motivo`
   prototipo Phaser previo (`../tiny-valor`) ya existe como antecedente; se conserva intacto y
   esta carpeta arranca como proyecto **nativo Godot 4**, no como port.
 - **2026-12-02** — La "Linterna de Ceniza" pasa de ser solo un asset de luz a ser **la
-  mecánica de carga de la build** (poderá equivalently: ver `03` §4) — El GDD original la describía como
+  mecánica de carga de la build** (poder así: ver `03` §4) — El GDD original la describía como
   herramienta narrativa pero sin función jugable; darle carga crea el vector de decisión
   "invierto en fuerza o en supervivencia" que faltaba.
 - **2026-12-02** — Se decide que la **alarma de respawn sea regional y no global**, y que la
-  escalada de un guardián sea por *número de campamentos reanimados*, no por tiempo — Esto
-  hace la escalada **legible yPreparation-able**: el jugador sabe exactamente cuánto está
+  escalada de un guardián sea por _número de campamentos reanimados_, no por tiempo — Esto
+  hace la escalada **legible y preparable**: el jugador sabe exactamente cuánto está
   subiendo la apuesta.
 - **2026-12-02** — Se fija la regla de **"curación estricta"**: no hay curas fuera de guardianes
   y altares de sangre. Se documenta el **dolor de esta regla** como riesgo conocido de diseño
@@ -99,7 +97,7 @@ Formato: `AAAA-MM-DD — Decisión — Motivo`
   tipo** (no por feature), `resources/` para todo el balance editable en caliente,
   `assets/source/` con `.gdignore` para los editables, `assets/packs/` para los packs de
   terceros verbatim. Detalle y motivos en `06-GUIA-DE-IMPLEMENTACION.md` §1.
-- **2026-12-02** — **Los 3 packs de arteShared ya están dentro del proyecto** (`assets/packs/`).
+- **2026-12-02** — **Los 3 packs de arte compartido ya están dentro del proyecto** (`assets/packs/`).
   El Soldier del pack Tiny RPG 01 tiene **3 animaciones de ataque**, que encaja con el combo
   de 3 golpes y con la mutación "3er golpe = onda". Inventario con rutas exactas en `06` §10.
 - **2026-12-02** — **Regla de colisión fijada**: toda detección de daño es `Area2D` contra `Area2D`
@@ -124,12 +122,12 @@ en los documentos:
 1. **¿La run es por región o continua por las 6 regiones?** Ahora mismo el GDD sugiere que la
    "alarma regional" y la "llave rúnica" son por región, lo que implica que puedes repetir
    una región. Falta decidir si las 6 regiones se encadenan en una run larga o si cada una es
-   una run corta con meta-progresión entre ellas. →影响a todo el `03` y `07`.
+   una run corta con meta-progresión entre ellas. →afecta a todo el `03` y `07`.
 2. **¿Cuánto dura una run objetivo?** 15 min o 45 min? Cambia la profundidad de build vs.
    rejugabilidad y si la metajuego tiene peso.
 3. **¿El jugador puede perder un punto de atributo de forma permanente en un Altar de Sangre?**
-   Es una decisión *dura* y muy buena con roguelite, pero exige que el jugador pueda
-   *elegir* a quién sacrifica y que la UI lo haga legible.
+   Es una decisión _dura_ y muy buena con roguelite, pero exige que el jugador pueda
+   _elegir_ a quién sacrifica y que la UI lo haga legible.
 4. **¿El guardián 6 (Seraphiel) se unlockea al matar a los otros 5, o es la puerta inicial?**
    Cambia el orden de discovery del jugador.
 5. **¿La "Llave Rúnica" se consume al entrar a la puerta del guardián o se conserva como
@@ -137,4 +135,4 @@ en los documentos:
 
 ---
 
-*Documento siguiente: `01-GDD.md`*
+_Documento siguiente: `01-GDD.md`_
