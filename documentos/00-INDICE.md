@@ -51,8 +51,26 @@ tome una decisión nueva, y entonces se actualiza este doc **primero**).
 - **Tensión de diseño se llama "Riesgo"**: hay tres monedas distintas y no deben mezclarse
   en la mente del jugador → ver `03-sistemas-y-balance.md` §1.
 - **Región**: las 6 zonas jugables. **Puerta**: el umbral físico a la región. **Guardián**: el jefe.
-- **Alma**: currency de cuota. **Esencia**: currency de nivel. **Ceniza**: currency de metajuego.
 - Números en tablas. always.
+
+### Glosario
+
+| Término | Significado |
+|---|---|
+| **Alma** | Moneda de **cuota**. Cada muerte da almas. Al alcanzar la cuota se forja la Llave Rúnica. |
+| **Esencia** | Moneda de **nivel**. Absorberla sube de nivel → da 3 puntos de atributo. Nunca escasea. |
+| **Ceniza** | Moneda de **metajuego**. Persiste entre partidas (se gasta en la Memoria del hub). |
+| **Alarma** | Contador 0–10+ de tensión de la región. Sube **una vez por campamento reanimado**. |
+| **Campamento** | Grupo de 5–12 enemigos. Es la unidad de spawn y de riesgo. |
+| **Hito de Ceniza** | Lo que deja un campamento limpio. **Pisarlo re anima el campamento** (+1 alarma). |
+| **Llave Rúnica** | Se forja al cumplir la cuota de almas. Abre la puerta del guardián. **No se pierde al morir.** |
+| **Linterna de Ceniza** | El farol del jugador. Se llena con la ceniza de los enemigos muertos y se gasta en el **Foco de Ceniza** (defensa pura). |
+| **Foco de Ceniza** | Burst defensivo: empuja enemigos, destruye proyectiles, da 0.5 s de invulnerabilidad. **No hace daño.** |
+| **Altar de Sangre** | Convierte **1 punto de atributo** en 1 poción. Cada sacrificio **+8% HP al guardián**. |
+| **Mutación** | Elección de build cada 6 niveles. Cambia **la silueta** del combo, no solo sus números. |
+| **Reliquia** | Recompensa permanente *dentro de la partida* que da un guardián. |
+| **Oath / Juramento** | Una partida completa: las 6 puertas, en el orden que elija el jugador. |
+| **Ecos** | Meta-moneda entre partidas. Distinta de la Ceniza (que es intra-partida). |
 
 ---
 
