@@ -1,7 +1,8 @@
 # Las Seis Puertas — Centro de Documentación
 
 > Proyecto: **Tiny Valor: Sixfold Oath** / **Las Seis Puertas**
-> Motor objetivo: **Godot 4.3+** (GDScript), export a Windows / Linux / Steam Deck / Web
+> Motor objetivo: **Godot 4.7.2 stable** (GDScript), export a Windows / Linux / Steam Deck / Web
+> Godot en esta máquina: portable en `H:\personal\juegostreejs\Godot_v4.7.2-stable_win64.exe\`
 
 Este centro de documentación es la **fuente de verdad de diseño** del juego. Todo el
 código (Godot) y todo el arte deben derivarse de lo que está aquí. Si el código y el
@@ -12,7 +13,7 @@ tome una decisión nueva, y entonces se actualiza este doc **primero**).
 
 ## Reglas de uso
 
-1. **No se escribe código aquí.** Los documentostalk about _qué_ es el juego y _por qué_.
+1. **No se escribe código aquí.** Los documentos hablan de _qué_ es el juego y _por qué_.
    Los valores numéricos sí se documentan (son decisiones de diseño), pero no hay
    GDScript, ni shaders, ni snippets.
 2. **Cada decisión tiene motivo.** Si algo cambia, se anota el porqué en el changelog
@@ -40,6 +41,9 @@ tome una decisión nueva, y entonces se actualiza este doc **primero**).
 | 08  | `08-CHECKLISTS-Y-QA.md`        | Listas de verificación para probar el juego sin bugs ni "game feel" roto.                                |
 | 09  | `09-BACKLOG-CREATIVO.md`       | Ideas que no entran en el MVP pero que ya están pensadas: armas, enemigos extra, eventos, variantes.     |
 
+**Los 10 documentos existen.** El set está completo y es la fuente de verdad del
+proyecto. El orden de lectura recomendado es 00 → 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08.
+
 ---
 
 ## Convenciones
@@ -49,7 +53,7 @@ tome una decisión nueva, y entonces se actualiza este doc **primero**).
 - **Tensión de diseño se llama "Riesgo"**: hay tres monedas distintas y no deben mezclarse
   en la mente del jugador → ver `03-SISTEMAS-Y-BALANCE.md` §1.
 - **Región**: las 6 zonas jugables. **Puerta**: el umbral físico a la región. **Guardián**: el jefe.
-- Números en tablas. always.
+- Números en tablas. Siempre.
 
 ### Glosario
 
@@ -111,6 +115,25 @@ Formato: `AAAA-MM-DD — Decisión — Motivo`
 - **2026-12-02** — En Godot **4.4+** los archivos `.import` laterales **sí** contienen los ajustes
   de importación y **deben versionarse**. La plantilla de Godot 4.7 lo hace bien: **no** añadir
   `*.import` al `.gitignore`.
+- **2026-12-02** — Se completan los documentos que faltaban: **04** (6 regiones + hojas de patrón
+  de los 6 guardianes), **05** (presupuesto de juice: 20 efectos con duración y prioridad),
+  **07** (roadmap de 12 hitos, 0–11, con entregables y criterios de aceptación observables) y
+  **08** (17 checklists + las 12 trampas de Godot convertidas en casos de prueba). El set pasa
+  de 6 a **10 documentos** — Con 4 huecos, el diseño se leía a medias; un doc que falta es una
+  decisión que se está tomando sin querer.
+- **2026-12-02** — Cada casilla de los checklists dice **CÓMO se comprueba**, no solo qué se
+  comprueba — Una casilla sin método de prueba es una opinión, no una verificación.
+- **2026-12-02** — El documento `03` se renombra de `03-sistemas-y-balance.md` a
+  **`03-SISTEMAS-Y-BALANCE.md`** —
+  Todos los docs del set usan mayúsculas salvo ese; un único nombre en minúsculas se lee como
+  un descuido y rompe el orden visual del mapa.
+- **2026-12-02** — **Godot 4.7.2 stable portable** confirmado en
+  `H:\personal\juegostreejs\Godot_v4.7.2-stable_win64.exe\` (versión `4.7.2.stable.official`) —
+  Godot **no está en el PATH**, así que la ruta absoluta y los comandos de apertura y ejecución
+  quedan escritos en el `README.md` raíz. El editor se abre por ruta, no por `godot`.
+- **2026-12-02** — Los hitos **3 (juice)** y **5 (dilema)** del roadmap quedan marcados como
+  ⭐ — Son los dos que más se saltan al hacer un action-RPG y los que más deciden si el juego
+  funciona. El hito 5 es donde nace la pregunta del juego.
 
 ---
 

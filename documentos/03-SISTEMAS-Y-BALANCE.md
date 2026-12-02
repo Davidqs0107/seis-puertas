@@ -409,3 +409,7 @@ cierra esa distancia. Esto obliga a la build.
   el guardián. Reintentar barato = el jugador se atreve a subir la alarma.
 - **2026-12-02** — **Añadido**: el Altar de Sangre sube +8% HP al guardián por cada
   sacrificio. Sin esto, el altar era un atajo gratis y rompía el sistema de riesgo.
+
+---
+
+*Ver también: `01-GDD.md`, `04-REGION-Y-JEFES.md`, `05-GAME-FEEL-Y-JUICE.md`, `06-GUIA-DE-IMPLEMENTACION.md`*

@@ -337,3 +337,7 @@ La prueba final, de arriba abajo:
 - **2026-12-02** — Los 12 bugs recurrentes de §10 se comprueban **siempre**, aunque
   el cambio no toque la zona. Es donde se cuelan las regresiones (sobre todo R1, el
   doble freeze, y R3, los i-frames rotos).
+
+---
+
+*Ver también: `05-GAME-FEEL-Y-JUICE.md`, `06-GUIA-DE-IMPLEMENTACION.md`, `07-ROADMAP.md`*

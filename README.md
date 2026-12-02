@@ -87,10 +87,10 @@ Detalle completo de cada carpeta: `documentos/06-GUIA-DE-IMPLEMENTACION.md`.
 - [x] Sistemas y tablas de balance
 - [x] Arquitectura de carpetas + guía de implementación
 - [x] Assets de arte base en el proyecto (3 packs)
-- [ ] **Godot 4.7 instalado** ← bloquea todo lo demás
-- [ ] Regiones y patrones de los jefes (doc 04)
-- [ ] Game feel (doc 05)
-- [ ] Roadmap (doc 07) y QA (doc 08)
+- [x] Godot 4.7.2 portable listo (en `H:\personal\juegostreejs\Godot_v4.7.2-stable_win64.exe\`)
+- [x] Regiones y patrones de los jefes (doc 04)
+- [x] Game feel y juice (doc 05)
+- [x] Roadmap (doc 07) y QA (doc 08)
 - [ ] Hito 0: `Main.tscn` + `Boot` + un rectángulo que se mueve
 
 ---

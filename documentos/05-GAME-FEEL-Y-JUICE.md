@@ -288,3 +288,7 @@ Antes de pasar de la Fase 1 a la Fase 2, esto debe ser **sí** en todas:
   queda enganchado detrás.
 - **2026-12-02** — El shake tiene **techo del 1.5% de la altura de ventana**. Un
   golpe no puede ser un terremoto.
+
+---
+
+*Ver también: `03-SISTEMAS-Y-BALANCE.md`, `04-REGION-Y-JEFES.md`, `06-GUIA-DE-IMPLEMENTACION.md`, `08-CHECKLISTS-Y-QA.md`*

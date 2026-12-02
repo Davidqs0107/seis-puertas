@@ -380,3 +380,7 @@ Un hito está cerrado cuando:
 - **2026-12-02** — El hito 9 incluye explícitamente la **resolución de la pregunta
   abierta #1** (run larga vs run corta) porque esa decisión cambia el hub, el
   `GameManager` y el diseño de guardado.
+
+---
+
+*Ver también: `01-GDD.md`, `03-SISTEMAS-Y-BALANCE.md`, `06-GUIA-DE-IMPLEMENTACION.md`, `08-CHECKLISTS-Y-QA.md`*
